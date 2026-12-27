@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+   <head>
+       <meta charset="utf-8">
+       <title>Информационный портал</title>
+       <link href="/style.css" rel="stylesheet">
+       <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+       <script src="/index.js" defer></script>
+   </head>
+   
+   <body>
+       <main class="container">
+           <!-- Главный экран (/) -->
+           <section id="home" class="home_style card">
+               <span class="badge">Главная страница</span>
+               <h1>Добро пожаловать в каталог подборок</h1>
+               <p class="subtitle">
+                   Здесь собраны структурированные списки по разным темам: от культовых игровых франшиз до популярных языков программирования и крупнейших банков. Выберите интересующий раздел ниже, чтобы перейти к просмотру.
+               </p>
+               <div class="nav-grid">
+                   <a href="/assasins" class="nav-card">
+                       <strong>Assassin's Creed</strong>
+                       <span>Хронология всех частей серии</span>
+                   </a>
+                   <a href="/farcry" class="nav-card">
+                       <strong>Far Cry</strong>
+                       <span>Все игры франшизы по дате выхода</span>
+                   </a>
+                   <a href="/languages" class="nav-card">
+                       <strong>Языки программирования</strong>
+                       <span>Топ востребованных технологий</span>
+                   </a>
+                   <a href="/banks" class="nav-card">
+                       <strong>Банки России</strong>
+                       <span>Список крупнейших финансовых организаций</span>
+                   </a>
+                   <button type="button" id="button22" class="blue-rect-btn">
+                       Получить данные об ОЗУ устройства
+                   </button>
+               </div>
+           </section>
+
+           <!-- Раздел Assassin's Creed (/assasins) -->
+           <section id="assasins" class="assasins_style card">
+               <a href="/" class="back-link">← На главную</a>
+               <h1>Список всех частей Assassin's Creed</h1>
+               <p class="sort-info">Тип сортировки: по дате выхода</p>
+               <ol class="styled-list">
+                   <li>Assassin's Creed (2007)</li>
+                   <li>Assassin's Creed 2 (2009)</li>
+                   <li>Assassin's Creed: Brotherhood (2010)</li>
+                   <li>Assassin's Creed: Revelations (2011)</li>
+                   <li>Assassin's Creed: 3 (2012)</li>
+                   <li>Assassin's Creed 4: Black Flag (2013)</li>
+                   <li>Assassin's Creed Rogue (2014)</li>
+                   <li>Assassin's Creed Unity (2014)</li>
+                   <li>Assassin's Creed Syndicate (2015)</li>
+                   <li>Assassin's Creed Origins (2017)</li>
+                   <li>Assassin's Creed Odyssey (2018)</li>
+                   <li>Assassin's Creed Valhalla (2020)</li>
+                   <li>Assassin's Creed Mirage (2023)</li>
+                   <li>Assassin's Creed Shadows (2025)</li>
+               </ol>
+               <div class="links-group">
+                   <a href="#" class="btn">Читать подробнее о серии игр Assassin's Creed</a>
+               </div>
+               <img src="/Assassin's Creed.jpeg" alt="Assassin's Creed" class="cover-img">
+           </section>
+
+           <!-- Раздел Языки программирования (/languages) -->
+           <section id="languages" class="languages_style card">
+               <a href="/" class="back-link">← На главную</a>
+               <h1>Списки всех языков програмирования</h1>
+               <p class="sort-info">Тип сортировки: популярность</p>
+               <ul class="styled-list">
+                   <li>Python</li>
+                   <li>JavaScript</li>
+                   <li>Java</li>
+                   <li>TypeScript</li>
+                   <li>C#</li>
+                   <li>C++</li>
+                   <li>PHP</li>
+                   <li>GO</li>
+                   <li>SQL</li>
+                   <li>Rust</li>
+               </ul>
+               <div class="links-group">
+                   <a href="#" class="btn">Подробнее о языках програмирования читать здесь</a>
+               </div>
+               <img src="/языкиПрограмирование.png" alt="Языки программирования" class="cover-img">
+           </section>
+
+           <!-- Раздел Банки России (/banks) -->
+           <section id="banks" class="banks_style card">
+               <a href="/" class="back-link">← На главную</a>
+               <h1>Крупнейшие банки россии:</h1>
+               <p class="sort-info">Тип сортировки: random</p>
+               <ul class="styled-list">
+                   <li>Сбербанк</li>
+                   <li>ВТБ</li>
+                   <li>Газпромбанк</li>
+                   <li>Альфа-Банк</li>
+                   <li>Россельхозбанк</li>
+                   <li>Т-Банк</li>
+                   <li>Совкомбанк</li>
+                   <li>Промсвязьбанк (ПСБ)</li>
+               </ul>
+               <div class="links-group">
+                   <a href="#" class="btn">Подробней о банках россии читать здесь</a>
+               </div>
+               <img src="/банки.png" alt="Банки России" class="cover-img">
+           </section>
+
+           <!-- Раздел Far Cry (/farcry) -->
+           <section id="farCry" class="farCry_style card">
+               <a href="/" class="back-link">← На главную</a>
+               <h1>Список всех игр Far Cry</h1>
+               <p class="sort-info">Тип сортировки: по дате выхода</p>
+               <ol class="styled-list">
+                   <li>Far Cry (2004)</li>
+                   <li>Far Cry 2 (2008)</li>
+                   <li>Far Cry 3 (2012)</li>
+                   <li>Far Cry 3: Blood Dragon (2013)</li>
+                   <li>Far Cry 4 (2014)</li>
+                   <li>Far Cry Primal (2016)</li>
+                   <li>Far Cry 5 (2018)</li>
+                   <li>Far Cry New Dawn (2019)</li>
+                   <li>Far Cry 6 (2021)</li>
+               </ol>
+               <div class="links-group">
+                   <a href="#" class="btn">Читать подробнее о серии игр Far Cry</a>
+                   <a href="/languages" class="btn btn-secondary">Перейти на сайт про языки програмирования</a>
+                   <a href="/banks" class="btn btn-secondary">Перейти на сайт про банки россии</a>
+               </div>
+               <img src="/FarCry.jpeg" alt="Far Cry" class="cover-img">
+           </section>
+
+           <!-- Страница ошибки 404 -->
+           <section id="page404" class="page404_style card error-card">
+               <div class="error-code">404</div>
+               <h1>Страница не найдена</h1>
+               <p class="subtitle">
+                   УПС! Похоже, такой страницы не существует или адрес был введен с ошибкой. Проверьте URL в адресной строке или вернитесь на главный экран.
+               </p>
+               <div class="links-group center">
+                   <a href="/" class="btn">Вернуться на главную</a>
+               </div>
+           </section>
+       </main>
+   </body>
+</html>
